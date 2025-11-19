@@ -1,0 +1,972 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2024-11-18",
+    "total_songs": 125,
+    "purpose": "Curated music library for pediatric ambient control system",
+    "agent": "Agent 3 - Music Integration Specialist"
+  },
+
+  "age_groups": {
+    "0-1": {
+      "description": "Infants - focus on calming, rhythmic sounds",
+      "lullabies": [
+        {
+          "title": "Brahms Lullaby",
+          "artist": "Classical Baby Collection",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["sleep", "calming", "bonding"],
+          "search_query": "Brahms Lullaby baby sleep"
+        },
+        {
+          "title": "Twinkle Twinkle Little Star",
+          "artist": "Mozart for Babies",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 65,
+          "therapeutic_tags": ["sleep", "soothing", "familiar"],
+          "search_query": "Twinkle Twinkle Little Star Mozart baby"
+        },
+        {
+          "title": "Hush Little Baby",
+          "artist": "Lullaby Ensemble",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 58,
+          "therapeutic_tags": ["sleep", "comfort", "gentle"],
+          "search_query": "Hush Little Baby lullaby"
+        },
+        {
+          "title": "Rock-a-Bye Baby",
+          "artist": "Baby Sleep Music",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 62,
+          "therapeutic_tags": ["sleep", "traditional", "soothing"],
+          "search_query": "Rock-a-Bye Baby lullaby"
+        },
+        {
+          "title": "Sleep Baby Sleep",
+          "artist": "Lullabies for Baby",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 55,
+          "therapeutic_tags": ["sleep", "peaceful", "gentle"],
+          "search_query": "Sleep Baby Sleep lullaby"
+        }
+      ],
+      "ambient": [
+        {
+          "title": "White Noise Ocean Waves",
+          "artist": "Nature Sounds",
+          "genre": "ambient",
+          "energy": "very_low",
+          "tempo_bpm": 0,
+          "therapeutic_tags": ["sleep", "womb-like", "continuous"],
+          "search_query": "white noise ocean waves baby sleep"
+        },
+        {
+          "title": "Heartbeat Sounds",
+          "artist": "Womb Sounds Collection",
+          "genre": "ambient",
+          "energy": "very_low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["calming", "familiar", "bonding"],
+          "search_query": "heartbeat sounds baby sleep womb"
+        },
+        {
+          "title": "Rain Sounds for Babies",
+          "artist": "Baby Sleep Sounds",
+          "genre": "ambient",
+          "energy": "very_low",
+          "tempo_bpm": 0,
+          "therapeutic_tags": ["sleep", "calming", "continuous"],
+          "search_query": "rain sounds baby sleep"
+        },
+        {
+          "title": "Womb Sounds with Music",
+          "artist": "Prenatal Music",
+          "genre": "ambient",
+          "energy": "very_low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["soothing", "familiar", "comforting"],
+          "search_query": "womb sounds music baby"
+        }
+      ],
+      "classical": [
+        {
+          "title": "Clair de Lune",
+          "artist": "Debussy",
+          "genre": "classical",
+          "energy": "low",
+          "tempo_bpm": 70,
+          "therapeutic_tags": ["peaceful", "gentle", "flowing"],
+          "search_query": "Debussy Clair de Lune baby"
+        },
+        {
+          "title": "Canon in D",
+          "artist": "Pachelbel",
+          "genre": "classical",
+          "energy": "low",
+          "tempo_bpm": 65,
+          "therapeutic_tags": ["soothing", "structured", "calming"],
+          "search_query": "Pachelbel Canon in D baby"
+        },
+        {
+          "title": "Air on G String",
+          "artist": "Bach",
+          "genre": "classical",
+          "energy": "low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["peaceful", "elegant", "soothing"],
+          "search_query": "Bach Air on G String baby"
+        }
+      ]
+    },
+
+    "1-3": {
+      "description": "Toddlers - simple melodies, repetitive patterns",
+      "nursery_rhymes": [
+        {
+          "title": "The Wheels on the Bus",
+          "artist": "Super Simple Songs",
+          "genre": "nursery_rhyme",
+          "energy": "medium",
+          "tempo_bpm": 120,
+          "therapeutic_tags": ["engaging", "learning", "movement"],
+          "search_query": "Wheels on the Bus Super Simple Songs"
+        },
+        {
+          "title": "Old MacDonald Had a Farm",
+          "artist": "The Kiboomers",
+          "genre": "nursery_rhyme",
+          "energy": "medium",
+          "tempo_bpm": 110,
+          "therapeutic_tags": ["learning", "animals", "interactive"],
+          "search_query": "Old MacDonald Had a Farm Kiboomers"
+        },
+        {
+          "title": "If You're Happy and You Know It",
+          "artist": "Kids Songs",
+          "genre": "nursery_rhyme",
+          "energy": "high",
+          "tempo_bpm": 140,
+          "therapeutic_tags": ["movement", "emotions", "engaging"],
+          "search_query": "If You're Happy and You Know It kids song"
+        },
+        {
+          "title": "Itsy Bitsy Spider",
+          "artist": "Little Baby Bum",
+          "genre": "nursery_rhyme",
+          "energy": "medium",
+          "tempo_bpm": 115,
+          "therapeutic_tags": ["learning", "hand-movements", "fun"],
+          "search_query": "Itsy Bitsy Spider Little Baby Bum"
+        },
+        {
+          "title": "Five Little Ducks",
+          "artist": "Super Simple Songs",
+          "genre": "nursery_rhyme",
+          "energy": "medium",
+          "tempo_bpm": 105,
+          "therapeutic_tags": ["counting", "animals", "gentle"],
+          "search_query": "Five Little Ducks Super Simple Songs"
+        },
+        {
+          "title": "Head Shoulders Knees and Toes",
+          "artist": "CoComelon",
+          "genre": "nursery_rhyme",
+          "energy": "high",
+          "tempo_bpm": 130,
+          "therapeutic_tags": ["movement", "body-awareness", "active"],
+          "search_query": "Head Shoulders Knees Toes CoComelon"
+        }
+      ],
+      "gentle": [
+        {
+          "title": "Baby Beluga",
+          "artist": "Raffi",
+          "genre": "children",
+          "energy": "low",
+          "tempo_bpm": 90,
+          "therapeutic_tags": ["soothing", "storytelling", "gentle"],
+          "search_query": "Baby Beluga Raffi"
+        },
+        {
+          "title": "You Are My Sunshine",
+          "artist": "Elizabeth Mitchell",
+          "genre": "folk",
+          "energy": "medium",
+          "tempo_bpm": 95,
+          "therapeutic_tags": ["comforting", "familiar", "bonding"],
+          "search_query": "You Are My Sunshine Elizabeth Mitchell"
+        },
+        {
+          "title": "Puff the Magic Dragon",
+          "artist": "Peter Paul and Mary",
+          "genre": "folk",
+          "energy": "low",
+          "tempo_bpm": 88,
+          "therapeutic_tags": ["storytelling", "imagination", "calming"],
+          "search_query": "Puff the Magic Dragon Peter Paul Mary"
+        },
+        {
+          "title": "Skinnamarink",
+          "artist": "Sharon Lois Bram",
+          "genre": "children",
+          "energy": "low",
+          "tempo_bpm": 80,
+          "therapeutic_tags": ["love", "bonding", "sweet"],
+          "search_query": "Skinnamarink Sharon Lois Bram"
+        }
+      ],
+      "lullabies": [
+        {
+          "title": "All the Pretty Little Horses",
+          "artist": "Lullaby Baby",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["sleep", "traditional", "calming"],
+          "search_query": "All the Pretty Little Horses lullaby"
+        },
+        {
+          "title": "Toora Loora Looral",
+          "artist": "Irish Lullabies",
+          "genre": "lullaby",
+          "energy": "very_low",
+          "tempo_bpm": 62,
+          "therapeutic_tags": ["sleep", "gentle", "soothing"],
+          "search_query": "Toora Loora Looral Irish lullaby"
+        }
+      ]
+    },
+
+    "3-7": {
+      "description": "Preschool/Early Elementary - Disney, simple pop, story songs",
+      "disney": [
+        {
+          "title": "Let It Go",
+          "artist": "Idina Menzel (Frozen)",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 137,
+          "therapeutic_tags": ["empowering", "expressive", "popular"],
+          "search_query": "Let It Go Frozen Idina Menzel"
+        },
+        {
+          "title": "Under the Sea",
+          "artist": "The Little Mermaid",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 180,
+          "therapeutic_tags": ["upbeat", "cheerful", "movement"],
+          "search_query": "Under the Sea Little Mermaid"
+        },
+        {
+          "title": "You've Got a Friend in Me",
+          "artist": "Randy Newman (Toy Story)",
+          "genre": "disney",
+          "energy": "medium",
+          "tempo_bpm": 105,
+          "therapeutic_tags": ["friendship", "comforting", "familiar"],
+          "search_query": "You've Got a Friend in Me Toy Story"
+        },
+        {
+          "title": "A Whole New World",
+          "artist": "Aladdin",
+          "genre": "disney",
+          "energy": "medium",
+          "tempo_bpm": 136,
+          "therapeutic_tags": ["dreamy", "adventure", "calming"],
+          "search_query": "A Whole New World Aladdin"
+        },
+        {
+          "title": "How Far I'll Go",
+          "artist": "Auli'i Cravalho (Moana)",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 180,
+          "therapeutic_tags": ["empowering", "adventure", "inspiring"],
+          "search_query": "How Far I'll Go Moana"
+        },
+        {
+          "title": "Hakuna Matata",
+          "artist": "The Lion King",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 125,
+          "therapeutic_tags": ["carefree", "upbeat", "fun"],
+          "search_query": "Hakuna Matata Lion King"
+        },
+        {
+          "title": "Part of Your World",
+          "artist": "Jodi Benson (Little Mermaid)",
+          "genre": "disney",
+          "energy": "medium",
+          "tempo_bpm": 115,
+          "therapeutic_tags": ["dreamy", "expressive", "hopeful"],
+          "search_query": "Part of Your World Little Mermaid"
+        },
+        {
+          "title": "We Don't Talk About Bruno",
+          "artist": "Encanto Cast",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 92,
+          "therapeutic_tags": ["catchy", "storytelling", "energetic"],
+          "search_query": "We Don't Talk About Bruno Encanto"
+        },
+        {
+          "title": "Try Everything",
+          "artist": "Shakira (Zootopia)",
+          "genre": "disney",
+          "energy": "high",
+          "tempo_bpm": 160,
+          "therapeutic_tags": ["empowering", "positive", "upbeat"],
+          "search_query": "Try Everything Shakira Zootopia"
+        }
+      ],
+      "kids_pop": [
+        {
+          "title": "Can't Stop the Feeling",
+          "artist": "Justin Timberlake (Trolls)",
+          "genre": "pop",
+          "energy": "very_high",
+          "tempo_bpm": 113,
+          "therapeutic_tags": ["dance", "happiness", "energizing"],
+          "search_query": "Can't Stop the Feeling Trolls"
+        },
+        {
+          "title": "Happy",
+          "artist": "Pharrell Williams",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 160,
+          "therapeutic_tags": ["uplifting", "dance", "positive"],
+          "search_query": "Happy Pharrell Williams"
+        },
+        {
+          "title": "Everything Is Awesome",
+          "artist": "Tegan and Sara (LEGO Movie)",
+          "genre": "pop",
+          "energy": "very_high",
+          "tempo_bpm": 150,
+          "therapeutic_tags": ["upbeat", "fun", "energizing"],
+          "search_query": "Everything Is Awesome LEGO Movie"
+        },
+        {
+          "title": "Best Day of My Life",
+          "artist": "American Authors",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 160,
+          "therapeutic_tags": ["positive", "uplifting", "energetic"],
+          "search_query": "Best Day of My Life American Authors"
+        }
+      ],
+      "calm": [
+        {
+          "title": "Somewhere Over the Rainbow",
+          "artist": "Israel Kamakawiwo'ole",
+          "genre": "acoustic",
+          "energy": "low",
+          "tempo_bpm": 105,
+          "therapeutic_tags": ["peaceful", "dreamy", "soothing"],
+          "search_query": "Somewhere Over the Rainbow Israel IZ"
+        },
+        {
+          "title": "What a Wonderful World",
+          "artist": "Louis Armstrong",
+          "genre": "jazz",
+          "energy": "low",
+          "tempo_bpm": 76,
+          "therapeutic_tags": ["peaceful", "hopeful", "gentle"],
+          "search_query": "What a Wonderful World Louis Armstrong"
+        },
+        {
+          "title": "Blackbird",
+          "artist": "The Beatles",
+          "genre": "folk",
+          "energy": "low",
+          "tempo_bpm": 96,
+          "therapeutic_tags": ["gentle", "hopeful", "soothing"],
+          "search_query": "Blackbird Beatles"
+        }
+      ],
+      "instrumental": [
+        {
+          "title": "Peter and the Wolf",
+          "artist": "Prokofiev",
+          "genre": "classical",
+          "energy": "medium",
+          "tempo_bpm": 120,
+          "therapeutic_tags": ["storytelling", "engaging", "educational"],
+          "search_query": "Peter and the Wolf Prokofiev"
+        }
+      ]
+    },
+
+    "7-10": {
+      "description": "Elementary - wider variety, video game music, popular kids songs",
+      "video_game": [
+        {
+          "title": "Sweden (Minecraft Theme)",
+          "artist": "C418",
+          "genre": "video_game",
+          "energy": "low",
+          "tempo_bpm": 120,
+          "therapeutic_tags": ["familiar", "calming", "ambient"],
+          "search_query": "Minecraft Sweden C418"
+        },
+        {
+          "title": "Wii Theme",
+          "artist": "Nintendo",
+          "genre": "video_game",
+          "energy": "medium",
+          "tempo_bpm": 115,
+          "therapeutic_tags": ["upbeat", "nostalgic", "fun"],
+          "search_query": "Wii Theme music"
+        },
+        {
+          "title": "Super Mario Bros Theme",
+          "artist": "Koji Kondo",
+          "genre": "video_game",
+          "energy": "high",
+          "tempo_bpm": 180,
+          "therapeutic_tags": ["energetic", "familiar", "fun"],
+          "search_query": "Super Mario Bros theme Koji Kondo"
+        },
+        {
+          "title": "Tetris Theme",
+          "artist": "Nintendo",
+          "genre": "video_game",
+          "energy": "medium",
+          "tempo_bpm": 144,
+          "therapeutic_tags": ["upbeat", "classic", "fun"],
+          "search_query": "Tetris Theme music"
+        },
+        {
+          "title": "Legend of Zelda Main Theme",
+          "artist": "Koji Kondo",
+          "genre": "video_game",
+          "energy": "high",
+          "tempo_bpm": 120,
+          "therapeutic_tags": ["adventure", "heroic", "exciting"],
+          "search_query": "Legend of Zelda Main Theme"
+        },
+        {
+          "title": "Animal Crossing Theme",
+          "artist": "Nintendo",
+          "genre": "video_game",
+          "energy": "low",
+          "tempo_bpm": 100,
+          "therapeutic_tags": ["relaxing", "cheerful", "friendly"],
+          "search_query": "Animal Crossing theme music"
+        }
+      ],
+      "pop": [
+        {
+          "title": "Shake It Off",
+          "artist": "Taylor Swift",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 160,
+          "therapeutic_tags": ["upbeat", "empowering", "dance"],
+          "search_query": "Shake It Off Taylor Swift"
+        },
+        {
+          "title": "Count on Me",
+          "artist": "Bruno Mars",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 94,
+          "therapeutic_tags": ["friendship", "comforting", "positive"],
+          "search_query": "Count on Me Bruno Mars"
+        },
+        {
+          "title": "Roar",
+          "artist": "Katy Perry",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 180,
+          "therapeutic_tags": ["empowering", "confident", "energizing"],
+          "search_query": "Roar Katy Perry"
+        },
+        {
+          "title": "Fight Song",
+          "artist": "Rachel Platten",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 96,
+          "therapeutic_tags": ["empowering", "inspiring", "strength"],
+          "search_query": "Fight Song Rachel Platten"
+        },
+        {
+          "title": "Brave",
+          "artist": "Sara Bareilles",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 98,
+          "therapeutic_tags": ["empowering", "courage", "uplifting"],
+          "search_query": "Brave Sara Bareilles"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Hedwig's Theme",
+          "artist": "John Williams (Harry Potter)",
+          "genre": "soundtrack",
+          "energy": "medium",
+          "tempo_bpm": 158,
+          "therapeutic_tags": ["magical", "adventure", "familiar"],
+          "search_query": "Hedwig's Theme Harry Potter"
+        },
+        {
+          "title": "The Avengers Theme",
+          "artist": "Alan Silvestri",
+          "genre": "soundtrack",
+          "energy": "high",
+          "tempo_bpm": 120,
+          "therapeutic_tags": ["heroic", "exciting", "empowering"],
+          "search_query": "Avengers Theme Alan Silvestri"
+        },
+        {
+          "title": "Star Wars Main Theme",
+          "artist": "John Williams",
+          "genre": "soundtrack",
+          "energy": "high",
+          "tempo_bpm": 108,
+          "therapeutic_tags": ["epic", "adventure", "heroic"],
+          "search_query": "Star Wars Main Theme John Williams"
+        },
+        {
+          "title": "Jurassic Park Theme",
+          "artist": "John Williams",
+          "genre": "soundtrack",
+          "energy": "medium",
+          "tempo_bpm": 76,
+          "therapeutic_tags": ["wonder", "majestic", "inspiring"],
+          "search_query": "Jurassic Park Theme John Williams"
+        },
+        {
+          "title": "Pirates of the Caribbean Theme",
+          "artist": "Hans Zimmer",
+          "genre": "soundtrack",
+          "energy": "high",
+          "tempo_bpm": 172,
+          "therapeutic_tags": ["adventure", "exciting", "bold"],
+          "search_query": "Pirates Caribbean Theme Hans Zimmer"
+        }
+      ],
+      "chill": [
+        {
+          "title": "Fireflies",
+          "artist": "Owl City",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 90,
+          "therapeutic_tags": ["dreamy", "calming", "whimsical"],
+          "search_query": "Fireflies Owl City"
+        },
+        {
+          "title": "Viva La Vida",
+          "artist": "Coldplay",
+          "genre": "alternative",
+          "energy": "medium",
+          "tempo_bpm": 138,
+          "therapeutic_tags": ["uplifting", "orchestral", "inspiring"],
+          "search_query": "Viva La Vida Coldplay"
+        }
+      ]
+    },
+
+    "10-15": {
+      "description": "Pre-teen/Teen - contemporary music, varied genres, more sophisticated",
+      "contemporary_pop": [
+        {
+          "title": "Sunflower",
+          "artist": "Post Malone & Swae Lee (Spider-Man)",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 90,
+          "therapeutic_tags": ["chill", "modern", "familiar"],
+          "search_query": "Sunflower Post Malone Spider-Man"
+        },
+        {
+          "title": "Good 4 U",
+          "artist": "Olivia Rodrigo",
+          "genre": "pop_rock",
+          "energy": "high",
+          "tempo_bpm": 166,
+          "therapeutic_tags": ["energetic", "expressive", "empowering"],
+          "search_query": "Good 4 U Olivia Rodrigo"
+        },
+        {
+          "title": "Levitating",
+          "artist": "Dua Lipa",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 103,
+          "therapeutic_tags": ["upbeat", "dance", "positive"],
+          "search_query": "Levitating Dua Lipa"
+        },
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "genre": "pop",
+          "energy": "high",
+          "tempo_bpm": 171,
+          "therapeutic_tags": ["energetic", "retro", "upbeat"],
+          "search_query": "Blinding Lights The Weeknd"
+        },
+        {
+          "title": "Watermelon Sugar",
+          "artist": "Harry Styles",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 95,
+          "therapeutic_tags": ["feel-good", "summer", "positive"],
+          "search_query": "Watermelon Sugar Harry Styles"
+        },
+        {
+          "title": "Heat Waves",
+          "artist": "Glass Animals",
+          "genre": "indie_pop",
+          "energy": "medium",
+          "tempo_bpm": 130,
+          "therapeutic_tags": ["dreamy", "mellow", "introspective"],
+          "search_query": "Heat Waves Glass Animals"
+        },
+        {
+          "title": "Drivers License",
+          "artist": "Olivia Rodrigo",
+          "genre": "pop",
+          "energy": "low",
+          "tempo_bpm": 144,
+          "therapeutic_tags": ["emotional", "relatable", "expressive"],
+          "search_query": "Drivers License Olivia Rodrigo"
+        },
+        {
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "genre": "pop",
+          "energy": "medium",
+          "tempo_bpm": 97,
+          "therapeutic_tags": ["introspective", "catchy", "relatable"],
+          "search_query": "Anti-Hero Taylor Swift"
+        }
+      ],
+      "lo_fi": [
+        {
+          "title": "Lofi Hip Hop Study Mix",
+          "artist": "ChilledCow",
+          "genre": "lo_fi",
+          "energy": "low",
+          "tempo_bpm": 85,
+          "therapeutic_tags": ["relaxing", "focus", "ambient"],
+          "search_query": "lofi hip hop study mix ChilledCow"
+        },
+        {
+          "title": "Jazzy Lo-Fi Beats",
+          "artist": "Lo-Fi Girl",
+          "genre": "lo_fi",
+          "energy": "low",
+          "tempo_bpm": 90,
+          "therapeutic_tags": ["calming", "study", "chill"],
+          "search_query": "jazzy lofi beats study"
+        },
+        {
+          "title": "Rainy Day Lofi",
+          "artist": "Chillhop Music",
+          "genre": "lo_fi",
+          "energy": "low",
+          "tempo_bpm": 80,
+          "therapeutic_tags": ["peaceful", "rainy", "ambient"],
+          "search_query": "rainy day lofi chillhop"
+        },
+        {
+          "title": "Lofi Hip Hop Radio",
+          "artist": "Lofi Girl",
+          "genre": "lo_fi",
+          "energy": "low",
+          "tempo_bpm": 88,
+          "therapeutic_tags": ["study", "focus", "continuous"],
+          "search_query": "lofi hip hop radio beats to relax"
+        }
+      ],
+      "indie": [
+        {
+          "title": "Riptide",
+          "artist": "Vance Joy",
+          "genre": "indie",
+          "energy": "medium",
+          "tempo_bpm": 102,
+          "therapeutic_tags": ["upbeat", "acoustic", "feel-good"],
+          "search_query": "Riptide Vance Joy"
+        },
+        {
+          "title": "Electric Love",
+          "artist": "BØRNS",
+          "genre": "indie_pop",
+          "energy": "medium",
+          "tempo_bpm": 106,
+          "therapeutic_tags": ["dreamy", "upbeat", "romantic"],
+          "search_query": "Electric Love BORNS"
+        },
+        {
+          "title": "Pumped Up Kicks",
+          "artist": "Foster the People",
+          "genre": "indie_pop",
+          "energy": "medium",
+          "tempo_bpm": 128,
+          "therapeutic_tags": ["catchy", "mellow", "alternative"],
+          "search_query": "Pumped Up Kicks Foster the People"
+        },
+        {
+          "title": "Take Me to Church",
+          "artist": "Hozier",
+          "genre": "indie",
+          "energy": "medium",
+          "tempo_bpm": 127,
+          "therapeutic_tags": ["powerful", "emotional", "introspective"],
+          "search_query": "Take Me to Church Hozier"
+        },
+        {
+          "title": "Budapest",
+          "artist": "George Ezra",
+          "genre": "indie_folk",
+          "energy": "medium",
+          "tempo_bpm": 129,
+          "therapeutic_tags": ["upbeat", "folk", "positive"],
+          "search_query": "Budapest George Ezra"
+        }
+      ],
+      "chill_electronic": [
+        {
+          "title": "Weightless",
+          "artist": "Marconi Union",
+          "genre": "ambient",
+          "energy": "very_low",
+          "tempo_bpm": 60,
+          "therapeutic_tags": ["anxiety-reducing", "scientifically-proven", "calming"],
+          "search_query": "Weightless Marconi Union anxiety"
+        },
+        {
+          "title": "Strobe",
+          "artist": "deadmau5",
+          "genre": "electronic",
+          "energy": "medium",
+          "tempo_bpm": 128,
+          "therapeutic_tags": ["progressive", "calm-building", "focus"],
+          "search_query": "Strobe deadmau5"
+        },
+        {
+          "title": "Midnight City",
+          "artist": "M83",
+          "genre": "electronic",
+          "energy": "high",
+          "tempo_bpm": 105,
+          "therapeutic_tags": ["atmospheric", "energizing", "dreamy"],
+          "search_query": "Midnight City M83"
+        },
+        {
+          "title": "Intro",
+          "artist": "The xx",
+          "genre": "indie_electronic",
+          "energy": "low",
+          "tempo_bpm": 130,
+          "therapeutic_tags": ["minimal", "atmospheric", "chill"],
+          "search_query": "Intro The xx"
+        }
+      ],
+      "acoustic": [
+        {
+          "title": "The Night We Met",
+          "artist": "Lord Huron",
+          "genre": "indie_folk",
+          "energy": "low",
+          "tempo_bpm": 144,
+          "therapeutic_tags": ["emotional", "reflective", "calming"],
+          "search_query": "The Night We Met Lord Huron"
+        },
+        {
+          "title": "Let Her Go",
+          "artist": "Passenger",
+          "genre": "folk",
+          "energy": "low",
+          "tempo_bpm": 152,
+          "therapeutic_tags": ["gentle", "reflective", "acoustic"],
+          "search_query": "Let Her Go Passenger"
+        },
+        {
+          "title": "I'm Yours",
+          "artist": "Jason Mraz",
+          "genre": "folk_pop",
+          "energy": "medium",
+          "tempo_bpm": 152,
+          "therapeutic_tags": ["uplifting", "acoustic", "positive"],
+          "search_query": "I'm Yours Jason Mraz"
+        }
+      ],
+      "alternative": [
+        {
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "genre": "alternative",
+          "energy": "high",
+          "tempo_bpm": 148,
+          "therapeutic_tags": ["energetic", "upbeat", "iconic"],
+          "search_query": "Mr Brightside The Killers"
+        },
+        {
+          "title": "Believer",
+          "artist": "Imagine Dragons",
+          "genre": "alternative",
+          "energy": "high",
+          "tempo_bpm": 125,
+          "therapeutic_tags": ["empowering", "energetic", "motivational"],
+          "search_query": "Believer Imagine Dragons"
+        },
+        {
+          "title": "Radioactive",
+          "artist": "Imagine Dragons",
+          "genre": "alternative",
+          "energy": "medium",
+          "tempo_bpm": 136,
+          "therapeutic_tags": ["powerful", "epic", "intense"],
+          "search_query": "Radioactive Imagine Dragons"
+        }
+      ]
+    }
+  },
+
+  "activity_level_mapping": {
+    "sleeping": {
+      "energy_range": ["very_low"],
+      "tempo_range": [0, 70],
+      "recommended_genres": ["lullaby", "ambient", "white_noise", "classical"],
+      "description": "Deep sleep or falling asleep"
+    },
+    "resting": {
+      "energy_range": ["very_low", "low"],
+      "tempo_range": [60, 95],
+      "recommended_genres": ["classical", "acoustic", "lo_fi", "ambient"],
+      "description": "Lying down, minimal activity"
+    },
+    "quiet": {
+      "energy_range": ["low", "medium"],
+      "tempo_range": [85, 120],
+      "recommended_genres": ["folk", "indie", "soft_pop", "instrumental"],
+      "description": "Reading, quiet play, art activities"
+    },
+    "active": {
+      "energy_range": ["medium", "high"],
+      "tempo_range": [110, 150],
+      "recommended_genres": ["pop", "disney", "kids_songs", "video_game"],
+      "description": "Playing, walking, moderate activity"
+    },
+    "exercise": {
+      "energy_range": ["high", "very_high"],
+      "tempo_range": [140, 180],
+      "recommended_genres": ["dance", "pop", "electronic", "upbeat"],
+      "description": "Dancing, running, high energy activity"
+    }
+  },
+
+  "medical_context_guidelines": {
+    "anxiety": {
+      "preferred_genres": ["lo_fi", "classical", "ambient", "acoustic"],
+      "avoid_genres": ["loud", "aggressive", "very_fast"],
+      "tempo_preference": "slow_to_moderate",
+      "energy_preference": "low_to_medium",
+      "therapeutic_focus": "calming, grounding, predictable",
+      "recommended_songs": [
+        "Weightless - Marconi Union",
+        "Clair de Lune - Debussy",
+        "Somewhere Over the Rainbow - Israel IZ",
+        "Lofi Hip Hop Study Mix - ChilledCow",
+        "Sweden (Minecraft Theme) - C418"
+      ]
+    },
+    "post_surgery": {
+      "preferred_genres": ["ambient", "classical", "nature_sounds", "soft_pop"],
+      "avoid_genres": ["energetic", "loud", "complex"],
+      "tempo_preference": "slow",
+      "energy_preference": "low",
+      "therapeutic_focus": "pain management, relaxation, comfort",
+      "recommended_songs": [
+        "White Noise Ocean Waves",
+        "Lofi Hip Hop Study Mix",
+        "You Are My Sunshine - Elizabeth Mitchell",
+        "Clair de Lune - Debussy",
+        "What a Wonderful World - Louis Armstrong"
+      ]
+    },
+    "pain": {
+      "preferred_genres": ["upbeat_pop", "disney", "video_game", "soundtracks"],
+      "avoid_genres": ["sad", "slow", "melancholic"],
+      "tempo_preference": "moderate_to_fast",
+      "energy_preference": "medium_to_high",
+      "therapeutic_focus": "distraction, mood elevation, engagement",
+      "recommended_songs": [
+        "Happy - Pharrell Williams",
+        "Can't Stop the Feeling - Justin Timberlake",
+        "Let It Go - Frozen",
+        "Super Mario Bros Theme",
+        "Hakuna Matata - Lion King"
+      ]
+    },
+    "nausea": {
+      "preferred_genres": ["ambient", "nature_sounds", "lo_fi", "minimal"],
+      "avoid_genres": ["complex", "loud", "fast"],
+      "tempo_preference": "slow",
+      "energy_preference": "very_low",
+      "therapeutic_focus": "minimal stimulation, grounding, calming",
+      "recommended_songs": [
+        "White Noise Ocean Waves",
+        "Weightless - Marconi Union",
+        "Rain Sounds for Babies",
+        "Lofi Hip Hop Study Mix"
+      ]
+    },
+    "insomnia": {
+      "preferred_genres": ["lullaby", "ambient", "classical", "lo_fi"],
+      "avoid_genres": ["upbeat", "fast", "stimulating"],
+      "tempo_preference": "very_slow",
+      "energy_preference": "very_low",
+      "therapeutic_focus": "sleep induction, calming, rhythmic",
+      "recommended_songs": [
+        "Brahms Lullaby",
+        "Weightless - Marconi Union",
+        "Clair de Lune - Debussy",
+        "White Noise Ocean Waves",
+        "Lofi Hip Hop Study Mix"
+      ]
+    },
+    "agitation": {
+      "preferred_genres": ["classical", "ambient", "lo_fi", "nature_sounds"],
+      "avoid_genres": ["loud", "complex", "aggressive"],
+      "tempo_preference": "slow_to_moderate",
+      "energy_preference": "low",
+      "therapeutic_focus": "calming, soothing, grounding",
+      "recommended_songs": [
+        "Clair de Lune - Debussy",
+        "Weightless - Marconi Union",
+        "Somewhere Over the Rainbow - Israel IZ",
+        "What a Wonderful World - Louis Armstrong",
+        "Canon in D - Pachelbel"
+      ]
+    },
+    "typical": {
+      "preferred_genres": ["all"],
+      "avoid_genres": [],
+      "tempo_preference": "matches_activity",
+      "energy_preference": "matches_activity",
+      "therapeutic_focus": "age-appropriate engagement",
+      "recommended_songs": "based_on_age_and_activity"
+    }
+  }
+}

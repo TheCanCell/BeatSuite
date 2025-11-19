@@ -1,0 +1,126 @@
+# ============================================================================
+# Pediatric Ambient Control System - Python Dependencies
+# ============================================================================
+# Python Version: 3.11+
+# Last Updated: 2024-11-18
+#
+# Installation:
+#   pip install -r requirements.txt
+#
+# For development dependencies:
+#   pip install -r requirements.txt -r requirements-dev.txt
+# ============================================================================
+
+# ============================================================================
+# Web Framework & API
+# ============================================================================
+
+# FastAPI - Modern, fast web framework for building APIs
+fastapi==0.115.0
+
+# Uvicorn - ASGI server for running FastAPI applications
+uvicorn[standard]==0.32.0
+
+# Python-Multipart - Required for handling file uploads and form data
+python-multipart==0.0.18
+
+# ============================================================================
+# Data Validation & Settings
+# ============================================================================
+
+# Pydantic v2 - Data validation using Python type hints
+pydantic==2.10.3
+
+# Pydantic Settings - Settings management using environment variables
+pydantic-settings==2.6.1
+
+# Python-dotenv - Load environment variables from .env file
+python-dotenv==1.0.1
+
+# ============================================================================
+# Google Cloud Platform & AI
+# ============================================================================
+
+# Google Cloud Vertex AI - AI and ML services platform
+google-cloud-aiplatform==1.75.0
+
+# Google Generative AI - Gemini API client
+google-generativeai==0.8.3
+
+# Google Auth - Authentication library for GCP
+google-auth==2.36.0
+
+# Google Cloud Core - Core functionality for GCP client libraries
+google-cloud-core==2.4.1
+
+# ============================================================================
+# External Music APIs
+# ============================================================================
+
+# Spotipy - Spotify Web API client
+spotipy==2.24.0
+
+# Google API Python Client - For YouTube Data API v3
+google-api-python-client==2.154.0
+
+# Google Auth OAuthlib - OAuth2 authentication flow
+google-auth-oauthlib==1.2.1
+
+# ============================================================================
+# HTTP & Networking
+# ============================================================================
+
+# HTTPX - Modern async HTTP client (used by various GCP libraries)
+httpx==0.28.1
+
+# Requests - HTTP library for Python (for API calls)
+requests==2.32.3
+
+# ============================================================================
+# Data Processing & Utilities
+# ============================================================================
+
+# Python-Jose - JSON Web Token (JWT) implementation for authentication
+python-jose[cryptography]==3.3.0
+
+# Passlib - Password hashing library (if user auth is added later)
+passlib[bcrypt]==1.7.4
+
+# ============================================================================
+# Logging & Monitoring
+# ============================================================================
+
+# Structlog - Structured logging for better observability
+structlog==24.4.0
+
+# Python JSON Logger - JSON formatted logs for Cloud Logging
+python-json-logger==3.2.1
+
+# ============================================================================
+# Date & Time
+# ============================================================================
+
+# Python-dateutil - Extensions to the standard datetime module
+python-dateutil==2.9.0.post0
+
+# Pytz - World timezone definitions
+pytz==2024.2
+
+# ============================================================================
+# Type Checking & Code Quality (Development)
+# ============================================================================
+# Note: Install these separately with requirements-dev.txt for development
+
+# ============================================================================
+# Production Server (Cloud Run)
+# ============================================================================
+
+# Gunicorn - Python WSGI HTTP Server (production grade)
+gunicorn==23.0.0
+
+# ============================================================================
+# CORS & Security
+# ============================================================================
+
+# Python-CORS - Cross-Origin Resource Sharing support (included in FastAPI)
+# Not needed as separate package - FastAPI includes CORS middleware

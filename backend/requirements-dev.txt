@@ -1,0 +1,59 @@
+# ============================================================================
+# Development Dependencies
+# ============================================================================
+# Install with: pip install -r requirements.txt -r requirements-dev.txt
+# ============================================================================
+
+# ============================================================================
+# Testing Framework
+# ============================================================================
+
+# Pytest - Testing framework for Python
+pytest==8.3.4
+
+# Pytest-asyncio - Async test support for pytest
+pytest-asyncio==0.24.0
+
+# Pytest-cov - Code coverage plugin for pytest
+pytest-cov==6.0.0
+
+# Pytest-mock - Mock/stub plugin for pytest
+pytest-mock==3.14.0
+
+# HTTPX - For testing FastAPI endpoints
+httpx==0.28.1
+
+# ============================================================================
+# Code Quality & Linting
+# ============================================================================
+
+# Black - Code formatter
+black==24.10.0
+
+# Ruff - Fast Python linter
+ruff==0.8.3
+
+# MyPy - Static type checker
+mypy==1.13.0
+
+# isort - Import sorting
+isort==5.13.2
+
+# ============================================================================
+# Development Tools
+# ============================================================================
+
+# IPython - Enhanced Python shell
+ipython==8.30.0
+
+# Jupyter - Interactive notebooks for testing
+jupyter==1.1.1
+
+# ============================================================================
+# Type Stubs
+# ============================================================================
+
+# Type stubs for libraries that don't include them
+types-requests==2.32.0.20241016
+types-python-dateutil==2.9.0.20241003
+types-pytz==2024.2.0.20241003
