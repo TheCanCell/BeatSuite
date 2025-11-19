@@ -383,6 +383,119 @@ def medical_context(request):
 
 
 # ============================================================================
+# Mock Fixtures for AI Services
+# ============================================================================
+
+@pytest.fixture
+def mock_gemini_response():
+    """Provide mock Gemini API response.
+
+    Returns:
+        Dict: Mock response data
+    """
+    return {
+        "is_valid": True,
+        "safety_level": "safe",
+        "message": "Valid patient state",
+        "reasoning": "Heart rate and movement are appropriately correlated",
+        "recommendations": []
+    }
+
+
+@pytest.fixture
+def mock_lighting_response():
+    """Provide mock lighting decision response.
+
+    Returns:
+        Dict: Mock lighting parameters
+    """
+    return {
+        "color": "#4FC3F7",
+        "color_name": "Light Blue",
+        "lux": 300,
+        "transition_seconds": 3,
+        "reasoning": "Calming blue light for anxiety reduction"
+    }
+
+
+@pytest.fixture
+def mock_music_response():
+    """Provide mock music selection response.
+
+    Returns:
+        Dict: Mock music recommendation
+    """
+    return {
+        "volume": 35,
+        "reasoning": "Low volume calming music for rest",
+        "primary_track_index": 0
+    }
+
+
+@pytest.fixture
+def mock_vertex_service(mocker, mock_gemini_response):
+    """Provide a mock VertexAIService.
+
+    Args:
+        mocker: pytest-mock fixture
+        mock_gemini_response: Mock response data
+
+    Returns:
+        Mock VertexAIService instance
+    """
+    mock_service = mocker.Mock()
+    mock_service.generate_content.return_value = "Test response"
+    mock_service.generate_structured_content.return_value = mock_gemini_response
+    mock_service.clear_cache.return_value = None
+    mock_service.get_cache_stats.return_value = {
+        "cache_size": 0,
+        "cache_keys": [],
+        "cache_ttl_minutes": 5
+    }
+    return mock_service
+
+
+@pytest.fixture
+def mock_music_service(mocker):
+    """Provide a mock MusicService.
+
+    Args:
+        mocker: pytest-mock fixture
+
+    Returns:
+        Mock MusicService instance
+    """
+    from backend.models.schemas import MusicTrack
+
+    mock_service = mocker.Mock()
+    mock_service.recommend_music.return_value = [
+        MusicTrack(
+            title="Brahms' Lullaby",
+            artist="Classical Baby",
+            youtube_id="dQw4w9WgXcQ",  # Valid 11-char YouTube ID
+            genre="classical",
+            energy_level="very_low",
+            tempo_bpm=65,
+            duration_seconds=180,
+            therapeutic_tags=["calming", "soothing"],
+            reasoning="Calming lullaby perfect for sleep promotion with slow tempo"
+        ),
+        MusicTrack(
+            title="Twinkle Twinkle Little Star",
+            artist="Nursery Rhymes",
+            youtube_id="yCjJyiqpAuU",  # Valid 11-char YouTube ID
+            genre="lullaby",
+            energy_level="low",
+            tempo_bpm=70,
+            duration_seconds=150,
+            therapeutic_tags=["calming", "familiar"],
+            reasoning="Familiar melody that provides comfort and relaxation for children"
+        )
+    ]
+    return mock_service
+
+
+# ============================================================================
 # Cleanup Fixtures
 # ============================================================================
 
@@ -400,3 +513,19 @@ def reset_singletons():
 
     reset_state_manager()
     reset_logging_service()
+
+    # Reset agent singletons
+    try:
+        from backend.services.vertex_ai_service import reset_vertex_ai_service
+        from backend.agents.maestro import reset_maestro_agent
+        from backend.agents.safety_monitor import reset_safety_monitor_agent
+        from backend.agents.environment_agent import reset_environment_agent
+        from backend.agents.music_therapist import reset_music_therapist_agent
+
+        reset_vertex_ai_service()
+        reset_maestro_agent()
+        reset_safety_monitor_agent()
+        reset_environment_agent()
+        reset_music_therapist_agent()
+    except ImportError:
+        pass  # Agents might not be fully implemented yet

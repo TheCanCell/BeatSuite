@@ -143,7 +143,7 @@ Track {i}:
 - Title: {track.title}
 - Artist: {track.artist}
 - Genre: {track.genre}
-- Energy: {track.energy}
+- Energy: {track.energy_level}
 - Tempo: {track.tempo_bpm} BPM
 - Tags: {', '.join(track.therapeutic_tags)}
 """)
