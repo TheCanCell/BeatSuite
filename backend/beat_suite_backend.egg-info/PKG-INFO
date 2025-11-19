@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: beat-suite-backend
+Version: 0.1.0
+Summary: Beat Suite adaptive clinical environment backend
+Author: Beat Suite
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.23
+Requires-Dist: pydantic>=2.4
+Requires-Dist: pydantic-settings>=2.2
+Requires-Dist: langchain>=0.1
+Requires-Dist: langchain-community>=0.0.30
+Requires-Dist: prisma>=0.10.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: httpx>=0.25
+Requires-Dist: numpy>=1.25
+Requires-Dist: scipy>=1.11
+Requires-Dist: google-cloud-aiplatform>=1.38
+Requires-Dist: python-dotenv>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: anyio; extra == "dev"
+
+# Beat Suite Backend
+
+This directory hosts the FastAPI + LangChain + Prisma prototype described in the root README. See `../README.md` for the full product write-up.

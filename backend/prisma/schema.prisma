@@ -1,0 +1,85 @@
+generator client {
+  provider        = "prisma-client-py"
+  interface       = "asyncio"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Patient {
+  id              Int               @id @default(autoincrement())
+  mrn             String            @unique
+  name            String
+  preferredGenres String @default("[]")
+  photoSensitive  Boolean           @default(false)
+  notes           String?
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  sensorSnapshots SensorSnapshot[]
+  nurseNotes      NurseNote[]
+  overrides       OverrideCommand[]
+  environmentLogs EnvironmentLog[]
+  recommendations Recommendation[]
+}
+
+model SensorSnapshot {
+  id             Int       @id @default(autoincrement())
+  patient        Patient   @relation(fields: [patientId], references: [id])
+  patientId      Int
+  heartRate      Float?
+  hrvRmssd       Float?
+  movementIndex  Float?
+  spo2           Float?
+  skinTemp       Float?
+  createdAt      DateTime  @default(now())
+}
+
+model NurseNote {
+  id             Int       @id @default(autoincrement())
+  patient        Patient   @relation(fields: [patientId], references: [id])
+  patientId      Int
+  painScore      Int?
+  rassScore      Int?
+  comfortScore   Int?
+  sleepQuality   String?
+  medicationNote String?
+  tag            String?
+  createdAt      DateTime  @default(now())
+}
+
+model OverrideCommand {
+  id        Int      @id @default(autoincrement())
+  patient   Patient  @relation(fields: [patientId], references: [id])
+  patientId Int
+  reason    String
+  action    String
+  durationMins Int
+  active    Boolean @default(true)
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+}
+
+model EnvironmentLog {
+  id            Int       @id @default(autoincrement())
+  patient       Patient   @relation(fields: [patientId], references: [id])
+  patientId     Int
+  lightScene    String
+  musicPreset   String
+  volume        Float
+  brightness    Float
+  colorTemp     Int
+  createdAt     DateTime  @default(now())
+}
+
+model Recommendation {
+  id            Int       @id @default(autoincrement())
+  patient       Patient   @relation(fields: [patientId], references: [id])
+  patientId     Int
+  summary       String
+  lightScene    String
+  musicPreset   String
+  confidence    Float
+  createdAt     DateTime  @default(now())
+}

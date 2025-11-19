@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+.env
+backend/.venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Prisma
+dev.db
+backend/prisma/dev.db
+backend/prisma/migrations/
+
+# macOS
+.DS_Store
+
+.venv/
