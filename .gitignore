@@ -1,21 +1,19 @@
 # Python
 __pycache__/
-*.py[cod]
-*.db
-.env
-backend/.venv/
+*.pyc
+*.pyo
+*.pyd
 
-# Node
-node_modules/
-frontend/node_modules/
-frontend/dist/
+# Virtualenv
+.venv/
+venv/
 
-# Prisma
-dev.db
-backend/prisma/dev.db
-backend/prisma/migrations/
-
-# macOS
+# OS
 .DS_Store
 
-.venv/
+# Data / output
+getData/
+viz_output/
+viz_one_day/
+*.json  # optionally comment this out if you want to track some sample JSON files
+docs/

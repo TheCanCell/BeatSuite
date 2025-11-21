@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+aiohttp
+pydantic
+pandas
+matplotlib
+seaborn
+numpy
+streamlit
